@@ -1,0 +1,1 @@
+Hello world. This is a small dataset for training a tiny LLM from scratch. It won’t be as powerful as GPT-4, but it helps you understand the principles behind transformers.
